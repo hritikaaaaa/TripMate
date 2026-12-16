@@ -35,3 +35,7 @@ export function useIsPlaceSaved(id: string | undefined) {
   const current = useSyncExternalStore(subscribe, getSnapshot, getSnapshot);
   return id ? current.has(id) : false;
 }
+export function useSavedPlaceIds() {
+  const current = useSyncExternalStore(subscribe, getSnapshot, getSnapshot);
+  return current;
+}
